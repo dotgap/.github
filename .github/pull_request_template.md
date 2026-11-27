@@ -6,5 +6,5 @@
 
 <!-- Tests added or run, or how you checked it by hand. -->
 
-- [ ] `pnpm test` and `pnpm typecheck` pass
+- [ ] Tests and type checks pass
 - [ ] Docs or examples updated, if behavior changed
